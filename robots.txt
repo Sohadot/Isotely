@@ -2,5 +2,18 @@
 # The v0 reference interface is built but not yet approved for publication
 # (see domain-dossier.md, Foundation Gate). Kept out of indexes until the
 # authority gate is passed. No sitemap is published while unapproved.
+# Social previews may fetch only the home URL (including query strings)
+# and the share image. This does not approve search indexing or release
+# the full acquisition-page candidate. robots.txt is not access control.
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+Allow: /$
+Allow: /?
+Allow: /assets/images/isotely-social-2026-12.png$
+Disallow: /
+
 User-agent: *
 Disallow: /
