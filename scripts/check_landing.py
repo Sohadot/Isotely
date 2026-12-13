@@ -6,6 +6,7 @@ import hashlib
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+from runpy import run_path
 import struct
 from urllib.parse import unquote, urlsplit
 
@@ -74,8 +75,8 @@ def check_surface(root: Path = ROOT) -> list[str]:
     if metas.get('robots') != 'noindex,nofollow':
         failures.append('Candidate must retain noindex,nofollow')
     robots = (root / 'robots.txt').read_text()
-    if 'Disallow: /' not in robots or 'Allow:' in robots:
-        failures.append('Restrictive robots policy changed')
+    check_robots = run_path(str(ROOT / 'scripts/check_social_preview.py'))['check_robots']
+    failures.extend(check_robots(robots))
     canon = [a.get('href') for tag, a in page.elements if tag == 'link' and a.get('rel') == 'canonical']
     if canon != ['https://isotely.com/'] or metas.get('og:url') != canon[0]:
         failures.append('Canonical / Open Graph origin mismatch')

@@ -8,7 +8,7 @@ A review candidate for an acquisition-oriented conceptual digital asset, grounde
 
 - Strategic direction selected under the owner's delegated management authority on 13 December 2026.
 - One consolidated candidate replaces the five alternative positioning proposals, PRs #4–#8, subject to the preservation manifest.
-- Review only: no merge or deployment of this landing page, no indexing approval. `robots.txt` and page-level `noindex,nofollow` remain restrictive.
+- Review only: no merge or deployment of this replacement landing page, no indexing approval. Page-level `noindex,nofollow` and the default robots crawl block remain; named social preview agents have only the bounded home/image exception published separately in PR #10.
 - Original AI-identity research and the legal-treatment proposals are retained. Their evidentiary status does not improve through consolidation.
 - PR #3 is the separate offline safety prerequisite. It creates no live RC-001 verdict.
 

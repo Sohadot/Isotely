@@ -61,3 +61,12 @@ Replace the old dossier's acquisition prohibition explicitly at the asset-positi
 Preserve all 47 original files enumerated in archive/provenance-manifest.json, including every changed file from PRs #4–#8 and the original AI-identity dossier/homepage/favicon. Only after the manifest and hosted candidate checks pass may the five alternatives be closed as superseded, with original branches and commits retained. They are not merged wholesale or silently rewritten. Archived approval language remains historical.
 
 PR #3 is a separate dormant safety prerequisite, approved for its software changes; no live experiment, human attestation, Falsifier 3 result, legal review or scientific validation is created by this decision. The existing robots exclusion and page noindex state remain. Desktop/mobile and keyboard browser acceptance on the actual candidate is still required before a landing release decision.
+
+## 2026-12-13 — Repair sharing on the existing public page
+
+- **Decision ID:** ISO-DEC-2026-12-13-02
+- **Authority:** owner's explicit request to repair the missing automatic social image, under delegated management authority.
+- **Scope:** separate PR #10 publishes only the original social PNG, eight image metadata elements and bounded preview-agent crawl access; the existing public page body is byte-identical.
+- **Release receipt:** PR #10 merged at 12179456366eb8ff305c420e92f4001881a15cea; hosted social checks and Pages deployment run 49093825790 passed.
+
+Default crawlers remain disallowed. Only Twitterbot, LinkedInBot, facebookexternalhit, Facebot and WhatsApp receive the exact home/image exceptions; page noindex/nofollow remains. The replacement landing in PR #9 is still Draft, pending real desktop/mobile and keyboard acceptance. Integration preserves its existing design and all 47 historical file bytes. A successful publication of source metadata is not evidence of every platform's cached or rendered preview.

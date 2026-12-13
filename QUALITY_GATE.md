@@ -14,8 +14,12 @@ Version: 1.0. Recorded: 2026-12-13. Current release status: **HOLD — browser a
 | Visual fidelity | Compare actual screenshots with the selected concept at native dimensions; document copy/layout/palette/type/asset comparison | **Not verified** |
 | Hosted CI | Green checks on final candidate SHA | Required before merge |
 | Production boundary | Check actual Pages source and resulting publication behavior before merge; do not infer a live release from this candidate | Pending |
-| Social preview | Actual PNG is checked in and metadata matches it; live crawler rendering is separate | Candidate asset only |
+| Social preview | Narrow PR #10 published the shared PNG and matching image metadata on the existing main page; candidate retains the same image and bounded preview-bot policy | Public source repaired; platform rendering remains separate |
 
 Browser limits observed during the backlog session: the extension control tool was unavailable; the cloud browser could not reach the local server; the system Chromium launcher points to a missing binary; the official Playwright browser download was unavailable. None is a visual pass. No access control was bypassed and no human test result is fabricated.
 
 This is a domain identity/acquisition page. It does not publish comparative legal findings or biomedical conclusions. Any later product or research claim must satisfy its own evidence requirements rather than inheriting clearance from this page.
+
+## 2026-12-13 — bounded social repair integration
+
+PR #10 is a separate main-branch repair for the already public page: the existing body was unchanged. Pages deployment run 49093825790 succeeded for merge 12179456366eb8ff305c420e92f4001881a15cea. This candidate incorporates that main history without claiming its replacement layout has been reviewed or released. The default robots group still disallows all crawling; named social preview agents may fetch only the home URL, its query-string variants and the exact sharing PNG. Both pages retain noindex/nofollow. robots.txt is a crawler instruction, not access control.
