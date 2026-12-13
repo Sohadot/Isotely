@@ -4,7 +4,7 @@ import shutil
 import tempfile
 import unittest
 
-from scripts.check_social_preview import check, ROOT, IMAGE_PATH
+from scripts.check_social_preview import check, ROOT, IMAGE_PATH, MAX_IMAGE_BYTES
 
 
 class SocialPreviewTests(unittest.TestCase):
@@ -28,16 +28,37 @@ class SocialPreviewTests(unittest.TestCase):
 
     def test_absent_asset_fails(self):
         (self.root / IMAGE_PATH.lstrip('/')).unlink()
-        self.assertIn('Missing social PNG', check(self.root))
+        self.assertIn('Missing social JPEG', check(self.root))
 
     def test_absent_og_image_fails(self):
         self.change('index.html', 'property="og:image"', 'property="removed:image"')
         self.assertTrue(any('og:image' in error for error in check(self.root)))
 
     def test_fabricated_dimensions_fail(self):
-        self.change('index.html', 'property="og:image:width" content="1731"',
-                    'property="og:image:width" content="1200"')
-        self.assertIn('Declared image dimensions differ from PNG', check(self.root))
+        self.change('index.html', 'property="og:image:width" content="1200"',
+                    'property="og:image:width" content="1731"')
+        self.assertIn('Declared image dimensions differ from JPEG', check(self.root))
+
+    def test_oversized_image_cannot_repeat_whatsapp_failure(self):
+        file = self.root / IMAGE_PATH.lstrip('/')
+        file.write_bytes(file.read_bytes() + b'\x00' * MAX_IMAGE_BYTES)
+        self.assertIn('Social image exceeds the 200 KB mobile budget', check(self.root))
+
+    def test_png_disguised_as_jpeg_fails(self):
+        file = self.root / IMAGE_PATH.lstrip('/')
+        original = ROOT / 'assets/images/isotely-social-2026-12.png'
+        file.write_bytes(original.read_bytes())
+        self.assertTrue(any('Invalid social JPEG' in error for error in check(self.root)))
+
+    def test_metadata_cannot_move_past_whatsapp_head_limit(self):
+        self.change('index.html', '<head>', '<head><!--' + 'x' * 300_000 + '-->')
+        self.assertIn('Sharing head must finish within the first 300 KB', check(self.root))
+
+    def test_metadata_must_be_inside_head(self):
+        self.change('index.html', 'property="og:image"', 'property="removed:image"')
+        self.change('index.html', '</body>',
+                    '<meta property="og:image" content="https://isotely.com' + IMAGE_PATH + '"></body>')
+        self.assertTrue(any('og:image' in error for error in check(self.root)))
 
     def test_broad_social_access_fails(self):
         self.change('robots.txt', 'Allow: /$', 'Allow: /')

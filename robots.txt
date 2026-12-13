@@ -12,6 +12,7 @@ User-agent: Facebot
 User-agent: WhatsApp
 Allow: /$
 Allow: /?
+Allow: /assets/images/isotely-social-2026-12-v2.jpg$
 Allow: /assets/images/isotely-social-2026-12.png$
 Disallow: /
 
