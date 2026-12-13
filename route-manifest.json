@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "origin": "https://isotely.com",
+  "status": "release_approved",
+  "release_authorized": true,
+  "routes": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "indexing": "noindex,nofollow"
+    }
+  ],
+  "archive_is_current_authority": false,
+  "release_decision": {
+    "id": "ISO-DEC-2026-12-13-04",
+    "authority": "Owner-delegated management; internal visual review by GM/ChatGPT",
+    "browser_evidence_run": 49097812928,
+    "reviewed_source_head": "834e98127597cfbf5f6c3b895c03312c1424ed70",
+    "artifact_id": 16669203486,
+    "artifact_sha256": "f552b766624f149e4d23076d3956b35d9b728cb64f4432bee5853b2d487ed86e",
+    "surface_sha256": {
+      "index.html": "a6a71ea8398d77bce574e9aee413b1a538c39cc72767bf261c06bf15ded32215",
+      "assets/site.css": "08b3a5fe19c28fdb6f05080f8f17fe2e73a914fbb0ed7f35f92d48a094e4e83c",
+      "assets/images/isotely-hero-2026-12.png": "27406b43eab53d9fc35eb9064a1e798a88e03aac7bcd41473e49284d73616ba9",
+      "assets/images/isotely-social-2026-12-v2.jpg": "ede48c259dc5b849fc80faec52925a9fa35cb9da8afe254a456a9302f9486be3",
+      "favicon.svg": "f20547dba4978722c67d0059e203f3cfc8fbf82bb118672c5b7e933c0fed69fd"
+    }
+  }
+}

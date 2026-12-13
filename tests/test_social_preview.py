@@ -69,7 +69,7 @@ class SocialPreviewTests(unittest.TestCase):
         self.assertTrue(any('default block' in error for error in check(self.root)))
 
     def test_indexing_release_fails(self):
-        self.change('index.html', 'noindex, nofollow', 'index, follow')
+        self.change('index.html', 'content="noindex', 'content="index')
         self.assertIn('Search-indexing hold changed', check(self.root))
 
 
