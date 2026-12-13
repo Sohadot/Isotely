@@ -1,5 +1,6 @@
 """Preservation and public-boundary regressions for the consolidated candidate."""
 import importlib.util
+import json
 from pathlib import Path
 import shutil
 import tempfile
@@ -15,7 +16,7 @@ class LandingTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory(prefix='isotely-landing-')
         self.root = Path(self.tmp.name)
-        for name in ['index.html', 'robots.txt', 'CNAME', 'favicon.svg', 'route-manifest.json', 'assets']:
+        for name in ['index.html', 'robots.txt', 'CNAME', 'favicon.svg', 'route-manifest.json', 'decision-log.md', 'assets']:
             src, dst = ROOT / name, self.root / name
             if src.is_dir():
                 shutil.copytree(src, dst)
@@ -33,6 +34,24 @@ class LandingTests(unittest.TestCase):
 
     def test_candidate_passes_without_browser_claim(self):
         self.assertEqual(checks.check_surface(self.root), [])
+
+    def test_candidate_cannot_self_authorize(self):
+        path = self.root / 'route-manifest.json'
+        manifest = json.loads(path.read_text())
+        manifest.update(status='review_candidate', release_authorized=True)
+        path.write_text(json.dumps(manifest))
+        self.assertIn('Candidate cannot self-authorize release', checks.check_surface(self.root))
+
+    def test_release_approval_requires_its_decision_record(self):
+        path = self.root / 'route-manifest.json'
+        manifest = json.loads(path.read_text())
+        manifest['release_decision'] = {}
+        path.write_text(json.dumps(manifest))
+        self.assertIn('Release approval record is incomplete', checks.check_surface(self.root))
+
+    def test_release_approval_cannot_cover_changed_copy(self):
+        self.mutate('A distinctive .com', 'A newly changed .com')
+        self.assertIn('Reviewed surface changed: index.html', checks.check_surface(self.root))
 
     def test_all_historical_material_is_preserved(self):
         self.assertEqual(checks.check_archive(ROOT), [])

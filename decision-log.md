@@ -80,3 +80,14 @@ Default crawlers remain disallowed. Only Twitterbot, LinkedInBot, facebookextern
 - **Correction:** separate PR #11 publishes a 95,435-byte, 1200 x 630 baseline JPEG export of the same art, at a new URL; retain the original PNG. Sharing metadata adopts the chosen umbrella identity.
 - **Checks:** enforce a stricter 200 KB mobile image budget, true JPEG dimensions/type, head placement and exact preview-agent crawl scope. General crawl block and noindex remain.
 - **Boundary:** new composer observation is still needed for actual WhatsApp card acceptance; do not claim it from probes. PR #9 remains Draft under its existing desktop/mobile/keyboard gate. No archive bytes or research verdict are changed.
+
+
+## 2026-12-13 - Approve the bounded identity landing after browser evidence review
+
+- **Decision ID:** ISO-DEC-2026-12-13-04
+- **Authority:** owner delegated strategic direction, routine implementation and quality decisions to management. Internal review performed by GM/ChatGPT, not an external reviewer or a human device test.
+- **Evidence:** Chromium 160.0.8195.19, real hosted run 49097812928 on source 834e98127597cfbf5f6c3b895c03312c1424ed70; artifact 16669203486, ZIP SHA-256 f552b766624f149e4d23076d3956b35d9b728cb64f4432bee5853b2d487ed86e.
+- **Observed:** desktop 1440x1000, emulated mobile 390x844 and narrow 320x740; 16 keyboard links, visible focus/skip navigation and four local source/acquisition anchors pass at each size. No console errors/warnings, failing resources, horizontal overflow or automatic external requests. No email or transaction was initiated.
+- **Visual review:** desktop/mobile full pages, acquisition states, all focus screenshots and narrow full page actually inspected. Copy hierarchy, ivory/forest palette, serif headings, symbolic artwork, source legibility, mobile stacking and footer matched the design specification. No clipping or redesign requirement found.
+- **Decision:** approve this fingerprinted static identity/acquisition surface for merge and publication through existing branch-based Pages automation after final hosted checks pass. This supersedes the earlier browser HOLD for this page only. Source-file fingerprints are recorded in route-manifest.json; changing that surface invalidates this acceptance.
+- **Boundaries:** general crawl exclusion and noindex/nofollow remain; no research verdict, legal clearance, biomedical claim, operating product or indexed release is approved. Actual WhatsApp/LinkedIn/X cards and physical-device assistive technology are not established by Chromium emulation.

@@ -64,8 +64,29 @@ def check_surface(root: Path = ROOT) -> list[str]:
     manifest = json.loads((root / 'route-manifest.json').read_text())
     if manifest['routes'] != [{'path': '/', 'file': 'index.html', 'indexing': 'noindex,nofollow'}]:
         failures.append('Unexpected public route or indexing state')
-    if manifest.get('release_authorized') is not False:
-        failures.append('Candidate cannot self-authorize release')
+    if manifest.get('status') == 'review_candidate':
+        if manifest.get('release_authorized') is not False:
+            failures.append('Candidate cannot self-authorize release')
+    elif manifest.get('status') == 'release_approved':
+        approval = manifest.get('release_decision', {})
+        if manifest.get('release_authorized') is not True or approval.get('id') != 'ISO-DEC-2026-12-13-04':
+            failures.append('Release approval record is incomplete')
+        log = root / 'decision-log.md'
+        if not log.is_file() or approval.get('id', 'MISSING') not in log.read_text():
+            failures.append('Release approval is absent from the decision log')
+        expected_paths = {'index.html', 'assets/site.css', 'assets/images/isotely-hero-2026-12.png',
+                          'assets/images/isotely-social-2026-12-v2.jpg', 'favicon.svg'}
+        digests = approval.get('surface_sha256', {})
+        if set(digests) != expected_paths:
+            failures.append('Reviewed surface fingerprint set is incomplete')
+        for name, digest in digests.items():
+            if name not in expected_paths:
+                continue
+            path = root / name
+            if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+                failures.append('Reviewed surface changed: ' + name)
+    else:
+        failures.append('Unrecognized release state')
     if len(page.ids) != len(set(page.ids)):
         failures.append('Duplicate element ID')
     if sum(tag == 'h1' for tag, _ in page.elements) != 1:
