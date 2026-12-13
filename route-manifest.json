@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "origin": "https://isotely.com",
+  "status": "review_candidate",
+  "release_authorized": false,
+  "routes": [
+    { "path": "/", "file": "index.html", "indexing": "noindex,nofollow" }
+  ],
+  "archive_is_current_authority": false
+}

@@ -1,0 +1,21 @@
+# Isotely — candidate release gate
+
+Version: 1.0. Recorded: 2026-12-13. Current release status: **HOLD — browser acceptance not established**.
+
+| Check | Evidence / requirement | State |
+| --- | --- | --- |
+| Strategic direction | Owner delegated the choice and implementation to management; thesis 3.0 records the chosen identity | Selected for candidate |
+| Lexical precision | Direct dictionary headword and university historical entry; modern applications labelled illustrative | Source review completed |
+| Preservation | Every file in the 47-entry manifest must match its recorded SHA-256 and historical source | Automated gate required |
+| Structural quality | Registered route, working local targets, unique IDs, image dimensions, metadata and restrictive indexing | Automated gate required |
+| Runtime privacy | Scriptless static page; no form, tracker, external font or automatic third-party request | Automated gate required |
+| Desktop/mobile presentation | Render at desktop and mobile sizes; inspect first viewport, long copy, art framing, source block and footer; no clipping/overflow | **Not verified** |
+| Keyboard and links | Traverse navigation, source anchors, acquisition links and focus states in a real browser | **Not verified** |
+| Visual fidelity | Compare actual screenshots with the selected concept at native dimensions; document copy/layout/palette/type/asset comparison | **Not verified** |
+| Hosted CI | Green checks on final candidate SHA | Required before merge |
+| Production boundary | Check actual Pages source and resulting publication behavior before merge; do not infer a live release from this candidate | Pending |
+| Social preview | Actual PNG is checked in and metadata matches it; live crawler rendering is separate | Candidate asset only |
+
+Browser limits observed during the backlog session: the extension control tool was unavailable; the cloud browser could not reach the local server; the system Chromium launcher points to a missing binary; the official Playwright browser download was unavailable. None is a visual pass. No access control was bypassed and no human test result is fabricated.
+
+This is a domain identity/acquisition page. It does not publish comparative legal findings or biomedical conclusions. Any later product or research claim must satisfy its own evidence requirements rather than inheriting clearance from this page.

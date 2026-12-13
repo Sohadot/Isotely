@@ -1,0 +1,335 @@
+{
+  "version": "1.0.0",
+  "purpose": "Exact historical proposal preservation; archived statements and approvals retain their historical context and are not current site authority.",
+  "entries": [
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "README.md",
+      "archive_path": "archive/strategy-proposals/pr-4/README.md",
+      "sha256": "144b1e47cb01381e8373e3ee2e60a69689d00696bad74713725e605285727d22"
+    },
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "archive/AI_IDENTITY_DOMAIN_DOSSIER_2026-10-24.md",
+      "archive_path": "archive/strategy-proposals/pr-4/archive/AI_IDENTITY_DOMAIN_DOSSIER_2026-10-24.md",
+      "sha256": "3ff1700b486d542cfffaba22456767dafa1aa4dd5e8a7caf86ff7e76c73bb3e0"
+    },
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "decision-log.md",
+      "archive_path": "archive/strategy-proposals/pr-4/decision-log.md",
+      "sha256": "928783581103035b12219dd2d4c501146dd0a8c80a756cc81811badf02f172c7"
+    },
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "docs/ISOTELY_CATEGORY_REFERENCE_v0.3.md",
+      "archive_path": "archive/strategy-proposals/pr-4/docs/ISOTELY_CATEGORY_REFERENCE_v0.3.md",
+      "sha256": "8402ed6cb6cc749d6c30e09e2d8129459601dceecd67f52a50d27694f516e22d"
+    },
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "docs/STRATEGIC_PIVOT_DECISION_2026-10-24.md",
+      "archive_path": "archive/strategy-proposals/pr-4/docs/STRATEGIC_PIVOT_DECISION_2026-10-24.md",
+      "sha256": "f8c6e17508e2667b32038cb404e36461bee50f0e06bda5b9740821efb3d34bc6"
+    },
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "domain-dossier.md",
+      "archive_path": "archive/strategy-proposals/pr-4/domain-dossier.md",
+      "sha256": "03b675c2a1e3439e3f15173cef38e2685223b6f9638885b4dea85aeeb9b3941c"
+    },
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "evidence/legal-status/canada-pilot.v0.1.json",
+      "archive_path": "archive/strategy-proposals/pr-4/evidence/legal-status/canada-pilot.v0.1.json",
+      "sha256": "d768cb47d386c91c40fb1377c6e3b54af7951c2af3a580e12b3ae0f55416fce3"
+    },
+    {
+      "pr_number": 4,
+      "source_commit": "2396759d4bfa7b7d77441a3d49c93e6ae3546e9b",
+      "original_path": "index.html",
+      "archive_path": "archive/strategy-proposals/pr-4/index.html",
+      "sha256": "4f2dcbd5be00520c09ccc08cfd60a10e3de9665e3e982f4b5661c82c993f51b3"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "ASSET_THESIS.md",
+      "archive_path": "archive/strategy-proposals/pr-5/ASSET_THESIS.md",
+      "sha256": "8d34a748c0f418e6fefe5fd3293d124a3166edc31c62e4b8da8a27579ec379c6"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "README.md",
+      "archive_path": "archive/strategy-proposals/pr-5/README.md",
+      "sha256": "69b3ccaa9b33b7e907b230c4c18508619c625f11a2faf8aaa9097d2876295f48"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "archive/ai-identity/domain-dossier-pre-pivot.md",
+      "archive_path": "archive/strategy-proposals/pr-5/archive/ai-identity/domain-dossier-pre-pivot.md",
+      "sha256": "3ff1700b486d542cfffaba22456767dafa1aa4dd5e8a7caf86ff7e76c73bb3e0"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "category/CATEGORY_REFERENCE.md",
+      "archive_path": "archive/strategy-proposals/pr-5/category/CATEGORY_REFERENCE.md",
+      "sha256": "a6dea5881872118b4318981be4d49ecd59e92a64469089ace99cb45f77792c08"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "category/COMMERCIAL_BLUEPRINT_AR.md",
+      "archive_path": "archive/strategy-proposals/pr-5/category/COMMERCIAL_BLUEPRINT_AR.md",
+      "sha256": "43fdded533639de3e2a74f0f338ce6a5e79030486499b5562ae8412c180b898d"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "domain-dossier.md",
+      "archive_path": "archive/strategy-proposals/pr-5/domain-dossier.md",
+      "sha256": "27c14dd1084943135c7cf14331be213f981261a32678f4c7da8d4ccfd60493d2"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "evidence/isotely_canada_parity_pilot_v0.1.json",
+      "archive_path": "archive/strategy-proposals/pr-5/evidence/isotely_canada_parity_pilot_v0.1.json",
+      "sha256": "ab46aefbd5e1e19327571a036f2f57c224070bbcac960a99a116b91a85373905"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "evidence/isotely_parity_record_v0.1.schema.json",
+      "archive_path": "archive/strategy-proposals/pr-5/evidence/isotely_parity_record_v0.1.schema.json",
+      "sha256": "d53bc218872d1d2007fc7db02c3bfb5eb8db9ce379cf00a89431ae8ea4e27ebe"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "index.html",
+      "archive_path": "archive/strategy-proposals/pr-5/index.html",
+      "sha256": "83df84bbb16284ea3009acd8f91546af274cc6d9b23c0852abee3072caf91811"
+    },
+    {
+      "pr_number": 5,
+      "source_commit": "37f7fc18ee2b1e8bd157d98174360d263a89dff1",
+      "original_path": "strategy/STRATEGIC_PIVOT_DECISION_2026-10-25.md",
+      "archive_path": "archive/strategy-proposals/pr-5/strategy/STRATEGIC_PIVOT_DECISION_2026-10-25.md",
+      "sha256": "b77b350a87b95278ca4bdc1da7afdc2b49ce969990a407956cb88057c2639ab7"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "ASSET_THESIS.md",
+      "archive_path": "archive/strategy-proposals/pr-6/ASSET_THESIS.md",
+      "sha256": "e13c1361d2d33cf55e29e6ab78ab22261ba6b380f6fd404b0bcfc0a537d77aa2"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "CATEGORY_REFERENCE.md",
+      "archive_path": "archive/strategy-proposals/pr-6/CATEGORY_REFERENCE.md",
+      "sha256": "a9251d6e8955353550362179f4e4a20a6a67cb7e98a6cd7169dd2bebb0d1e309"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "DECISION_LOG.md",
+      "archive_path": "archive/strategy-proposals/pr-6/DECISION_LOG.md",
+      "sha256": "99f2113f850ead2104e2cb9f7adf5e75718b78363b312078e56283f4fafd4046"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "README.md",
+      "archive_path": "archive/strategy-proposals/pr-6/README.md",
+      "sha256": "0b8b2a30e0b33020c6c37e9cbbf9a4f5f5416c23804ee8d038c9432e84d5d02b"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "archive/ai-identity/domain-dossier-2026-08-10.md",
+      "archive_path": "archive/strategy-proposals/pr-6/archive/ai-identity/domain-dossier-2026-08-10.md",
+      "sha256": "3ff1700b486d542cfffaba22456767dafa1aa4dd5e8a7caf86ff7e76c73bb3e0"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "archive/ai-identity/index-before-pivot.html",
+      "archive_path": "archive/strategy-proposals/pr-6/archive/ai-identity/index-before-pivot.html",
+      "sha256": "95474eb3382303b2ab8cc91f80254b810cd31d2962386b01a82aad0a80c6f0ba"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "domain-dossier.md",
+      "archive_path": "archive/strategy-proposals/pr-6/domain-dossier.md",
+      "sha256": "9a46f87f31683350fd0e8044f598976451625542f6aaf8b5735f60d7a798affc"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "favicon.svg",
+      "archive_path": "archive/strategy-proposals/pr-6/favicon.svg",
+      "sha256": "4ef9c2a48e8badc0991e8a6af36aa64551549cea6897699db8b1adbc253a29bd"
+    },
+    {
+      "pr_number": 6,
+      "source_commit": "10161fe23001544b974d1ba451d409450bfec2d7",
+      "original_path": "index.html",
+      "archive_path": "archive/strategy-proposals/pr-6/index.html",
+      "sha256": "94dfaed736fbfdc2c10c8dc394f0ea109ec7646cfe6228adc27f4f35b54931ca"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "ASSET_THESIS.md",
+      "archive_path": "archive/strategy-proposals/pr-7/ASSET_THESIS.md",
+      "sha256": "ed795ba71fc00b61c217cf3730be547d32c435423e897a85a21c589a0fa3ea5b"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "CATEGORY_REFERENCE.md",
+      "archive_path": "archive/strategy-proposals/pr-7/CATEGORY_REFERENCE.md",
+      "sha256": "3e286e16db0b57ad5081d0b808721f01f8676925ba534735c960ca36b34a1bcf"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "DECISION_LOG.md",
+      "archive_path": "archive/strategy-proposals/pr-7/DECISION_LOG.md",
+      "sha256": "a5602b6073598233f15e8419d737161ee520a03679d8a3406d650121c1800a98"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "QUALITY_GATE.md",
+      "archive_path": "archive/strategy-proposals/pr-7/QUALITY_GATE.md",
+      "sha256": "d18d0372e7add7e195856b7c09552857d40bea4047023c810b4343f818ecc558"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "README.md",
+      "archive_path": "archive/strategy-proposals/pr-7/README.md",
+      "sha256": "4c855bb61bc04aa759ea8bcb7ed53f25052f3b389e062f74f7a2345e96a42755"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "archive/AI_IDENTITY_DOMAIN_DOSSIER_pre_pivot_2026-10-25.md",
+      "archive_path": "archive/strategy-proposals/pr-7/archive/AI_IDENTITY_DOMAIN_DOSSIER_pre_pivot_2026-10-25.md",
+      "sha256": "3ff1700b486d542cfffaba22456767dafa1aa4dd5e8a7caf86ff7e76c73bb3e0"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "domain-dossier.md",
+      "archive_path": "archive/strategy-proposals/pr-7/domain-dossier.md",
+      "sha256": "04a0606697bbaef4447e8e34c3c5790d670b55757c5b4ccf32bbe6dc1833a225"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "index.html",
+      "archive_path": "archive/strategy-proposals/pr-7/index.html",
+      "sha256": "25bdfdb36cbaf3330ccbc9d5e0397eb72c88c4ce3fe3356a03955d05da994b4d"
+    },
+    {
+      "pr_number": 7,
+      "source_commit": "27ebfa92ce77885d188e2e0bf1da70c64237d433",
+      "original_path": "reference-cases/isotely-canada-2026-research-only.md",
+      "archive_path": "archive/strategy-proposals/pr-7/reference-cases/isotely-canada-2026-research-only.md",
+      "sha256": "9c5498124fc6ccbe25845443bcded0c8efd69546891cdd13ea00ec3b62a1d7d2"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "ASSET_THESIS.md",
+      "archive_path": "archive/strategy-proposals/pr-8/ASSET_THESIS.md",
+      "sha256": "a60eb4b31893cc20d73c2042a92b7ed82696ee9020a9c24a1f0147500d279def"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "CATEGORY_REFERENCE.md",
+      "archive_path": "archive/strategy-proposals/pr-8/CATEGORY_REFERENCE.md",
+      "sha256": "cf01b8a52c5ba8e7f8b8fe56c21e9018bc878089bc58fbdf225a49fdb093f36f"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "COMMERCIAL_MODEL.md",
+      "archive_path": "archive/strategy-proposals/pr-8/COMMERCIAL_MODEL.md",
+      "sha256": "0a14918f54ee0fcacdbdc861a2b6a1958704dc1e6671d37d35cc440619559355"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "DECISION_LOG.md",
+      "archive_path": "archive/strategy-proposals/pr-8/DECISION_LOG.md",
+      "sha256": "eea3c27718adf3ea980c6ad3bfbc4282322aee51832ce6cfbfb6b1f8433e8687"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "QUALITY_GATE.md",
+      "archive_path": "archive/strategy-proposals/pr-8/QUALITY_GATE.md",
+      "sha256": "6c13665e63187e1d77d1de6da2a0da3270a966ee36bfdb4f92ee66c36deb0451"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "README.md",
+      "archive_path": "archive/strategy-proposals/pr-8/README.md",
+      "sha256": "8d304a11bdd5a5b190a1dad9fae79df3bcd32b589e7058d0c1dafa5dcb0b7491"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "domain-dossier.md",
+      "archive_path": "archive/strategy-proposals/pr-8/domain-dossier.md",
+      "sha256": "e2be930acfd1ca173b47eca4ba9164ea3dd4a3078f1b5376afdcef3f2d50e95e"
+    },
+    {
+      "pr_number": 8,
+      "source_commit": "b3231a2bbfbaf3a55143584d67ecaf4550b5497f",
+      "original_path": "index.html",
+      "archive_path": "archive/strategy-proposals/pr-8/index.html",
+      "sha256": "320dc0dd419ec4f6811b4cf4c598da04ed3ae23ec32d30521e9fecf2eeccea9e"
+    },
+    {
+      "pr_number": null,
+      "source_commit": "f2af0a5ef5fcbc8edb8d75d776931988824d41d6",
+      "original_path": "domain-dossier.md",
+      "archive_path": "archive/ai-identity/domain-dossier.md",
+      "sha256": "3ff1700b486d542cfffaba22456767dafa1aa4dd5e8a7caf86ff7e76c73bb3e0"
+    },
+    {
+      "pr_number": null,
+      "source_commit": "f2af0a5ef5fcbc8edb8d75d776931988824d41d6",
+      "original_path": "index.html",
+      "archive_path": "archive/ai-identity/index.html",
+      "sha256": "95474eb3382303b2ab8cc91f80254b810cd31d2962386b01a82aad0a80c6f0ba"
+    },
+    {
+      "pr_number": null,
+      "source_commit": "f2af0a5ef5fcbc8edb8d75d776931988824d41d6",
+      "original_path": "favicon.svg",
+      "archive_path": "archive/ai-identity/favicon.svg",
+      "sha256": "f20547dba4978722c67d0059e203f3cfc8fbf82bb118672c5b7e933c0fed69fd"
+    }
+  ]
+}
