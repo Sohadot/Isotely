@@ -74,9 +74,8 @@ def check_surface(root: Path = ROOT) -> list[str]:
              for tag, a in page.elements if tag == 'meta'}
     if metas.get('robots') != 'noindex,nofollow':
         failures.append('Candidate must retain noindex,nofollow')
-    robots = (root / 'robots.txt').read_text()
-    check_robots = run_path(str(ROOT / 'scripts/check_social_preview.py'))['check_robots']
-    failures.extend(check_robots(robots))
+    sharing_checks = run_path(str(ROOT / 'scripts/check_social_preview.py'))
+    failures.extend(sharing_checks['check'](root))
     canon = [a.get('href') for tag, a in page.elements if tag == 'link' and a.get('rel') == 'canonical']
     if canon != ['https://isotely.com/'] or metas.get('og:url') != canon[0]:
         failures.append('Canonical / Open Graph origin mismatch')
@@ -107,19 +106,6 @@ def check_surface(root: Path = ROOT) -> list[str]:
         target = (root / (unquote(url.path).lstrip('/') or 'index.html')).resolve()
         if not target.is_relative_to(root.resolve()) or not target.is_file():
             failures.append(f'Unresolved local resource: {value}')
-    image = metas.get('og:image', '')
-    if image != metas.get('twitter:image') or not image.startswith('https://isotely.com/assets/images/'):
-        failures.append('Social card image mismatch')
-    else:
-        path = root / urlsplit(image).path.lstrip('/')
-        if not path.is_file():
-            failures.append('Missing social image')
-        else:
-            size = png_size(path)
-            if size != (int(metas.get('og:image:width', 0)), int(metas.get('og:image:height', 0))):
-                failures.append('Social metadata dimensions differ from real PNG')
-            if not 1.8 <= size[0] / size[1] <= 2.0 or path.stat().st_size > 5_000_000:
-                failures.append('Social image aspect or size unsuitable')
     for tag, attrs in page.elements:
         if tag == 'img':
             if not attrs.get('alt'):

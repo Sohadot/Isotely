@@ -70,3 +70,13 @@ PR #3 is a separate dormant safety prerequisite, approved for its software chang
 - **Release receipt:** PR #10 merged at 12179456366eb8ff305c420e92f4001881a15cea; hosted social checks and Pages deployment run 49093825790 passed.
 
 Default crawlers remain disallowed. Only Twitterbot, LinkedInBot, facebookexternalhit, Facebot and WhatsApp receive the exact home/image exceptions; page noindex/nofollow remains. The replacement landing in PR #9 is still Draft, pending real desktop/mobile and keyboard acceptance. Integration preserves its existing design and all 47 historical file bytes. A successful publication of source metadata is not evidence of every platform's cached or rendered preview.
+
+
+## 2026-12-13 - Correct WhatsApp sharing image delivery
+
+- **Decision ID:** ISO-DEC-2026-12-13-03
+- **Authority:** owner supplied a WhatsApp screenshot showing the first repair still had no image.
+- **Defect:** 1,540,546-byte PNG exceeded WhatsApp's documented <600 KB requirement. HTTP success alone was insufficient to establish app acceptance.
+- **Correction:** separate PR #11 publishes a 95,435-byte, 1200 x 630 baseline JPEG export of the same art, at a new URL; retain the original PNG. Sharing metadata adopts the chosen umbrella identity.
+- **Checks:** enforce a stricter 200 KB mobile image budget, true JPEG dimensions/type, head placement and exact preview-agent crawl scope. General crawl block and noindex remain.
+- **Boundary:** new composer observation is still needed for actual WhatsApp card acceptance; do not claim it from probes. PR #9 remains Draft under its existing desktop/mobile/keyboard gate. No archive bytes or research verdict are changed.

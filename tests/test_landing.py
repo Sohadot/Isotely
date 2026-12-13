@@ -58,7 +58,7 @@ class LandingTests(unittest.TestCase):
         self.assertTrue(any('third-party' in x for x in failures))
 
     def test_social_image_is_real_and_dimensions_are_not_fabricated(self):
-        self.mutate('content="1731"', 'content="1200"')
+        self.mutate('content="1200"', 'content="1731"')
         self.assertTrue(any('dimensions' in x for x in checks.check_surface(self.root)))
 
     def test_missing_hero_asset_cannot_pass(self):

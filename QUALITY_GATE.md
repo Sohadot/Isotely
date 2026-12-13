@@ -14,7 +14,7 @@ Version: 1.0. Recorded: 2026-12-13. Current release status: **HOLD — browser a
 | Visual fidelity | Compare actual screenshots with the selected concept at native dimensions; document copy/layout/palette/type/asset comparison | **Not verified** |
 | Hosted CI | Green checks on final candidate SHA | Required before merge |
 | Production boundary | Check actual Pages source and resulting publication behavior before merge; do not infer a live release from this candidate | Pending |
-| Social preview | Narrow PR #10 published the shared PNG and matching image metadata on the existing main page; candidate retains the same image and bounded preview-bot policy | Public source repaired; platform rendering remains separate |
+| Social preview | PR #11 corrects #10's oversized image with a 95,435-byte, 1200 × 630 JPEG; both validators enforce the mobile contract and bounded preview-bot policy | App composer acceptance remains separate |
 
 Browser limits observed during the backlog session: the extension control tool was unavailable; the cloud browser could not reach the local server; the system Chromium launcher points to a missing binary; the official Playwright browser download was unavailable. None is a visual pass. No access control was bypassed and no human test result is fabricated.
 
@@ -23,3 +23,8 @@ This is a domain identity/acquisition page. It does not publish comparative lega
 ## 2026-12-13 — bounded social repair integration
 
 PR #10 is a separate main-branch repair for the already public page: the existing body was unchanged. Pages deployment run 49093825790 succeeded for merge 12179456366eb8ff305c420e92f4001881a15cea. This candidate incorporates that main history without claiming its replacement layout has been reviewed or released. The default robots group still disallows all crawling; named social preview agents may fetch only the home URL, its query-string variants and the exact sharing PNG. Both pages retain noindex/nofollow. robots.txt is a crawler instruction, not access control.
+
+
+## 2026-12-13 — WhatsApp delivery correction
+
+The owner's Android screenshot disproved actual image rendering after the first repair. Its PNG exceeded WhatsApp's documented <600 KB limit. PR #11 uses the same artwork as a 95,435-byte baseline JPEG at a new versioned URL; the original PNG is retained. The shared validator now enforces a 200 KB budget, actual JPEG dimensions/type, metadata inside the first 300 KB of the head, and exact crawler scope. Source/HTTP compatibility remains distinct from a fresh WhatsApp composer observation. The full replacement landing remains Draft. See docs/SOCIAL_PREVIEW.md for the official source and export receipt.
